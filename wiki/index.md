@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Wiki Index"
-updated: 2026-04-07
+updated: 2026-06-18
 tags:
   - meta
   - index
@@ -23,14 +23,37 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
+Last updated: 2026-06-18 | Sources ingested: 6
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
 ---
 
+## Projects
+
+- [[projects/project-locations|Project Locations]] — local PC folders and GitHub repos
+- [[projects/jobfilter/index|JobFilter]]
+- [[projects/inkweave/overview|InkWeave]]
+- [[projects/openflowkit/overview|OpenFlowKit]]
+- [[projects/flipsignal/index|FlipSignal]]
+- [[projects/khutba.io/overview|khutba.io]]
+- [[projects/recall/index|Recall]]
+
+---
+
 ## Concepts
 
+- [[JobFilter Hub]] — **central node** for all JobFilter knowledge. Start here. (status: evergreen)
+- [[JobFilter Status]] — HOT CACHE: current build state, branches, CI, priorities. Read first for any JobFilter work (status: evergreen)
+- [[JobFilter Design System]] — V3 canonical design tokens, typography, page structure, copy rules (status: current)
+- [[JobFilter Product overview]] — product map: core Intake Engine + Vantage/Vicinity/Codex advantages + Free Tools funnel (status: current)
+- [[Intake Engine]] — core paid £49/mo product: 4-step filter link → GOLD/SILVER/BIN → WhatsApp ping (status: current)
+- [[Vantage]] — tender → bid deck transformer: 3D renders + infographics so small firms win £1M jobs (status: current)
+- [[Vicinity]] — completed-job → marketing-asset converter: turn camera roll into WhatsApp/website content (status: current)
+- [[Codex]] — technical-content → sales-asset transformer: manuals/schematics → videos, carousels, battle cards (status: current)
+- [[Free Tools]] — funnel-top utilities (quote calc, diesel calc, scans) driving Intake Engine signups (status: current)
+- [[JobFilter Onboarding Stages]] — 6-stage tradesman funnel; Stage 5 (first WhatsApp ping) is activation moment (status: current)
+- [[JobFilter Product Features]] — intake form, GOLD/SILVER/BIN filter engine, WhatsApp alerts, planned QR sticker + Stripe (status: current)
 - [[LLM Wiki Pattern]] — the pattern for building persistent, compounding knowledge bases using LLMs (status: mature)
 - [[Hot Cache]] — ~500-word session context file, updated after every ingest and session (status: mature)
 - [[Compounding Knowledge]] — why wiki knowledge grows more valuable over time, unlike RAG (status: mature)
@@ -44,6 +67,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object, distinct from ephemeral chat turns (status: developing)
 - [[Source-First Synthesis]]: provenance discipline; raw sources stay immutable while the wiki layer is synthesized and cited (status: developing)
 - [[Query-Time Retrieval]]: wiki query path synthesizes with citations; complementary to Obsidian's in-vault search (status: developing)
+- [[BidStats and UK public procurement APIs for JobFilter]]: recommendation and source stack for free UK tender ingestion (status: current)
 
 ---
 
@@ -63,6 +87,10 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 ## Sources
 
 - [[claude-obsidian-ecosystem-research]] — 2026-04-08 | web research across 16+ repos | 8 wiki pages created
+- [[BidStats Pricing and Insights API]] — official BidStats plan and API-tier pricing
+- [[Find a Tender OCDS API]] — official current UK procurement retrieval API
+- [[Contracts Finder Transition and OCDS API]] — legacy API and 2025 transition guidance
+- [[UK Procurement OCDS Bulk and Regional Feeds]] — OCP registry, Scotland, Wales, and data.gov.uk
 
 ---
 
